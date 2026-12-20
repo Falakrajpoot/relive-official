@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relieve - Evidence-based Physiotherapy Education | Pakistan</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============================================
+         ACCESS MODAL - Entry Form (Shows First)
+         ============================================ -->
+    <div id="accessModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Welcome to Relieve</h2>
+                <p>Evidence-based Physiotherapy Education</p>
+            </div>
+
+            <form id="accessForm">
+                <!-- Full Name Input -->
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-user"></i> Full Name
+                    </label>
+                    <input type="text" id="userName" required placeholder="Enter your full name">
+                </div>
+
+                <!-- Mobile Number Input -->
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-phone"></i> Mobile Number
+                    </label>
+                    <input type="tel" id="userPhone" required placeholder="03XX-XXXXXXX">
+                </div>
+
+                <!-- Email Input -->
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-envelope"></i> Email Address
+                    </label>
+                    <input type="email" id="userEmail" required placeholder="your@email.com">
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit">
+                    Access Website
+                </button>
+
+                <p class="privacy-note">
+                    Your information is secure and will not be shared.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- ============================================
+         MAIN WEBSITE CONTENT (Hidden Initially)
+         ============================================ -->
+    <div id="mainWebsite" class="hidden">
+
+        <!-- TOP BAR -->
+        <div class="top-bar">
+            <p>Evidence-based Physiotherapy Education | Pakistan</p>
+        </div>
+
+        <!-- NAVIGATION BAR -->
+        <nav class="navbar">
+            <div class="container">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1>
+                        <ul>Relive</ul>
+                    </h1>
+
+                </div>
+
+                <!-- Navigation Links -->
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#conditions">Conditions</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <!-- Right Side Buttons -->
+                <div class="nav-right">
+                    <!-- Language Toggle Button -->
+                    <button class="lang-toggle" onclick="toggleLanguage()">
+                        <i class="fas fa-globe"></i>
+                        <span id="langText">اردو</span>
+                    </button>
+
+                    <!-- WhatsApp Quick Button -->
+                    <a href="https://wa.me/923222838214" class="btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="mobile-toggle" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MOBILE MENU (Hidden by Default) -->
+        <div id="mobileMenu" class="mobile-menu hidden">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#conditions">Conditions</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- ============================================
+             HERO SECTION
+             ============================================ -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+
+                    <!-- Main Heading -->
+                    <h1 class="hero-title" data-en="Understand Pain. Restore Movement."
+                        data-ur="دوبارہ جینے کا سفر، نئی زندگی کی تعمیر">
+                        Relive.<br> Rebuilds the life.
+                    </h1>
+
+                    <!-- Subtitle -->
+                    <p class="hero-subtitle"
+                        data-en="Relieve is an evidence-based physiotherapy education platform by Dr. Ahmad Raza (DPT). We help people in Pakistan understand their pain, identify warning signs, and make safe decisions about recovery."
+                        data-ur="Relieve ایک evidence-based فزیوتھراپی ایجوکیشن پلیٹ فارم ہے، جسے ڈاکٹر احمد رضا (DPT) نے بنایا ہے۔ ہم پاکستان میں لوگوں کو درد کی اصل وجہ سمجھنے، خطرناک علامات (Red Flags) پہچاننے، اور ریکوری کے لیے صحیح فیصلہ کرنے میں مدد دیتے ہیں۔">
+                        Relieve is an evidence-based physiotherapy education platform by Dr. Ahmad Raza (DPT). We help
+                        people in Pakistan understand their pain, identify warning signs, and make safe decisions about
+                        recovery.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="hero-buttons">
+                        <a href="#conditions" class="btn-primary" data-en="Explore Conditions" data-ur="مسائل دیکھیں">
+                            Explore Conditions
+                        </a>
+                        <a href="https://wa.me/923222838214" class="btn-secondary" target="_blank"
+                            data-en="WhatsApp / Contact" data-ur="WhatsApp / رابطہ کریں">
+                            WhatsApp / Contact
+                        </a>
+                    </div>
+
+                    <!-- Trust Note -->
+                    <p class="hero-note"
+                        data-en='No "one-size-fits-all" exercises. No misleading claims. Only science + clinical reasoning.'
+                        data-ur='نہ "ایک exercise سب کچھ ٹھیک کر دے گی" والا دعویٰ، نہ غلط معلومات — صرف سائنسی اور کلینیکل گائیڈنس۔'>
+                        No "one-size-fits-all" exercises. No misleading claims. Only science + clinical reasoning.
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             TRUST STRIP - Why Relieve?
+             ============================================ -->
+        <section class="trust-strip">
+            <div class="container">
+                <h3 data-en="Why Relieve?" data-ur="Relieve کیوں؟">Why Relieve?</h3>
+
+                <div class="trust-grid">
+
+                    <!-- Trust Item 1 -->
+                    <div class="trust-item">
+                        <i class="fas fa-brain"></i>
+                        <h4 data-en="Clinical reasoning first" data-ur="Diagnosis سے پہلے reasoning">
+                            Clinical reasoning first
+                        </h4>
+                        <p data-en="(not random exercises)" data-ur="(not random exercises)">
+                            (not random exercises)
+                        </p>
+                    </div>
+
+                    <!-- Trust Item 2 -->
+                    <div class="trust-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4 data-en="Safety focused" data-ur="Safety first (Red flags)">
+                            Safety focused
+                        </h4>
+                        <p data-en="(red flags & screening)" data-ur="(red flags & screening)">
+                            (red flags & screening)
+                        </p>
+                    </div>
+
+                    <!-- Trust Item 3 -->
+                    <div class="trust-item">
+                        <i class="fas fa-home"></i>
+                        <h4 data-en="Pakistan-friendly guidance" data-ur="پاکستان کے مطابق practical guidance">
+                            Pakistan-friendly guidance
+                        </h4>
+                        <p data-en="(real-life movement & daily activities)"
+                            data-ur="(real-life movement & daily activities)">
+                            (real-life movement & daily activities)
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             CONDITIONS SECTION
+             ============================================ -->
+        <section id="conditions" class="conditions">
+            <div class="container">
+                <h2 data-en="Conditions We Cover" data-ur="ہم کن مسائل پر رہنمائی دیتے ہیں">Conditions We Cover</h2>
+                <p class="section-desc" data-en="Evidence-based education on common musculoskeletal, neurological, and other conditions." data-ur="عام جسمانی، اعصابی اور دیگر مسائل پر سائنسی رہنمائی۔">
+                    Evidence-based education on common musculoskeletal, neurological, and other conditions.
+                </p>
+
+                <!-- BACK PAIN CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-spine"></i data-en="Back &amp; Spine" data-ur="ریڑھ کی ہڈی اور کمر"> Back &amp; Spine</h3>
+                <div class="conditions-grid" id="conditionsContainer">
+
+                    <a href="backPain.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-bone"></i></div>
+                        <h3 data-en="Scoliosis" data-ur="اسکولیوسس">Scoliosis</h3>
+                        <p data-en="When the Spine Curves Sideways — causes, symptoms, and structured rehabilitation." data-ur="ریڑھ کی ہڈی کا ٹیڑھا پن — وجوہات، علامات اور بحالی کا منصوبہ۔">When the Spine Curves Sideways — causes, symptoms, and structured rehabilitation.</p>
+                    </a>
+
+                    <a href="scoliosis.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-compress-alt"></i></div>
+                        <h3 data-en="Lumbar Spinal Stenosis" data-ur="کمر کی ریڑھ کی ہڈی کا تنگ ہونا">Lumbar Spinal Stenosis</h3>
+                        <p data-en="Narrowing of the spinal canal causing pain, tingling, and difficulty walking." data-ur="ریڑھ کی نالی کا سکڑنا — درد، جھنجھناہٹ اور چلنے میں مشکل۔">Narrowing of the spinal canal causing pain, tingling, and difficulty walking.</p>
+                    </a>
+
+                    <a href="disk.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-circle-notch"></i></div>
+                        <h3 data-en="Disc Bulge" data-ur="ڈسک بلج">Disc Bulge</h3>
+                        <p data-en="When a spinal disc extends beyond its normal boundary — what it really means for you." data-ur="جب ریڑھ کی ڈسک اپنی جگہ سے ہٹ جائے — اصل میں کیا ہوتا ہے اور کیا کریں۔">When a spinal disc extends beyond its normal boundary — what it really means for you.</p>
+                    </a>
+
+                    <a href="spondy.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3 data-en="Spondylolisthesis" data-ur="سپونڈیلولیسٹھیسس">Spondylolisthesis</h3>
+                        <p data-en="When One Vertebra Slips Over Another — managing pain and restoring stability." data-ur="جب ایک ہڈی دوسری کے اوپر سرک جائے — درد کا انتظام اور استحکام کی بحالی۔">When One Vertebra Slips Over Another — managing pain and restoring stability.</p>
+                    </a>
+
+                    <a href="oestro.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-shield-virus"></i></div>
+                        <h3 data-en="Osteoporosis" data-ur="آسٹیوپوروسس">Osteoporosis</h3>
+                        <p data-en="When Bones Lose Density — understanding risk, prevention, and safe exercise." data-ur="جب ہڈیاں کمزور ہو جائیں — خطرے کو سمجھنا، بچاؤ اور محفوظ ورزش۔">When Bones Lose Density — understanding risk, prevention, and safe exercise.</p>
+                    </a>
+
+                </div>
+
+                <!-- NECK CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-head-side-cough"></i data-en="Neck" data-ur="گردن"> Neck</h3>
+                <div class="conditions-grid">
+
+                    <a href="neck_conditions.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-head-side-mask"></i></div>
+                        <h3 data-en="Neck Pain" data-ur="گردن کا درد">Neck Pain</h3>
+                        <p data-en="Common but not to be ignored — posture, muscle imbalance, and recovery strategies." data-ur="عام لیکن نظرانداز نہ کریں — پوسچر، پٹھوں کا عدم توازن اور بحالی۔">Common but not to be ignored — posture, muscle imbalance, and recovery strategies.</p>
+                    </a>
+
+                    <a href="cirvecal.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-circle-nodes"></i></div>
+                        <h3 data-en="Cervical Degenerative Disc Disease" data-ur="گردن کی ڈسک کی خرابی">Cervical Degenerative Disc Disease</h3>
+                        <p data-en="When Neck Discs Change Over Time — managing symptoms and maintaining function." data-ur="جب گردن کی ڈسکس وقت کے ساتھ تبدیل ہوں — علامات کا انتظام۔">When Neck Discs Change Over Time — managing symptoms and maintaining function.</p>
+                    </a>
+
+                </div>
+
+                <!-- KNEE CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-person-walking"></i data-en="Knee" data-ur="گھٹنا"> Knee</h3>
+                <div class="conditions-grid">
+
+                    <a href="kneeCondition.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-joint"></i></div>
+                        <h3 data-en="Knee Osteoarthritis" data-ur="گھٹنے کا گھسنا">Knee Osteoarthritis</h3>
+                        <p data-en="When the Knee Joint Wears Down — reducing pain and improving movement." data-ur="جب گھٹنے کا جوڑ گھس جائے — درد کم کرنا اور حرکت بہتر بنانا۔">When the Knee Joint Wears Down — reducing pain and improving movement.</p>
+                    </a>
+
+                    <a href="acl.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-bandage"></i></div>
+                        <h3 data-en="ACL Tear" data-ur="اے سی ایل کا پھٹنا">ACL Tear</h3>
+                        <p data-en="Anterior Cruciate Ligament Injury — structured rehab for a safe return to activity." data-ur="اگلی سلیغ کی چوٹ — محفوظ واپسی کے لیے منظم بحالی۔">Anterior Cruciate Ligament Injury — structured rehab for a safe return to activity.</p>
+                    </a>
+
+                    <a href="pcl.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-bandage"></i></div>
+                        <h3 data-en="PCL Tear" data-ur="پی سی ایل کا پھٹنا">PCL Tear</h3>
+                        <p data-en="Posterior Cruciate Ligament Injury — recovery, load management, and strengthening." data-ur="پچھلی سلیغ کی چوٹ — بحالی، بوجھ کا انتظام اور مضبوطی۔">Posterior Cruciate Ligament Injury — recovery, load management, and strengthening.</p>
+                    </a>
+
+                    <a href="menis.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-circle-half-stroke"></i></div>
+                        <h3 data-en="Meniscus Tear" data-ur="مینیسکس کا پھٹنا">Meniscus Tear</h3>
+                        <p data-en="When the Knee's Shock Absorber Is Damaged — conservative vs surgical options explained." data-ur="گھٹنے کا جھٹکا جذب کرنے والا ٹشو — قدامت پسند اور جراحی اختیارات۔">When the Knee's Shock Absorber Is Damaged — conservative vs surgical options explained.</p>
+                    </a>
+
+                </div>
+
+                <!-- FOOT CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-shoe-prints"></i data-en="Foot &amp; Ankle" data-ur="پاؤں اور ٹخنہ"> Foot &amp; Ankle</h3>
+                <div class="conditions-grid">
+
+                    <a href="footCondition.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-shoe-prints"></i></div>
+                        <h3 data-en="Plantar Fasciitis" data-ur="پلانٹر فیشیائٹس">Plantar Fasciitis</h3>
+                        <p data-en="A Common Cause of Heel Pain — load management, stretching, and progressive rehab." data-ur="ایڑی کے درد کی عام وجہ — بوجھ کا انتظام، اسٹریچنگ اور بحالی۔">A Common Cause of Heel Pain — load management, stretching, and progressive rehab.</p>
+                    </a>
+
+                </div>
+
+                <!-- WRIST CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-hand-dots"></i data-en="Wrist &amp; Hand" data-ur="کلائی اور ہاتھ"> Wrist &amp; Hand</h3>
+                <div class="conditions-grid">
+
+                    <a href="wrist_conditions.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-hand-dots"></i></div>
+                        <h3 data-en="Carpal Tunnel Syndrome" data-ur="کارپل ٹنل سنڈروم">Carpal Tunnel Syndrome</h3>
+                        <p data-en="When the Median Nerve Is Compressed — nerve gliding, ergonomics, and recovery." data-ur="جب کلائی میں اعصاب دب جائیں — نرو گلائیڈنگ اور ارگونومکس۔">When the Median Nerve Is Compressed — nerve gliding, ergonomics, and recovery.</p>
+                    </a>
+
+                </div>
+
+                <!-- NEUROLOGY CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-brain"></i data-en="Neurology" data-ur="اعصابی امراض"> Neurology</h3>
+                <div class="conditions-grid">
+
+                    <a href="neurolgy.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-bolt-lightning"></i></div>
+                        <h3 data-en="Peripheral Neuropathy" data-ur="پیریفیرل نیوروپیتھی">Peripheral Neuropathy</h3>
+                        <p data-en="When Nerves Outside the Brain Are Affected — symptoms, causes, and physiotherapy." data-ur="جب دماغ سے باہر کے اعصاب متاثر ہوں — علامات، وجوہات اور فزیوتھراپی۔">When Nerves Outside the Brain Are Affected — symptoms, causes, and physiotherapy.</p>
+                    </a>
+
+                    <a href="bell.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-face-meh"></i></div>
+                        <h3 data-en="Bell's Palsy" data-ur="بیلز پالسی">Bell's Palsy</h3>
+                        <p data-en="Sudden Facial Weakness — understanding recovery and rehabilitation options." data-ur="اچانک چہرے کی کمزوری — بحالی کے اختیارات کو سمجھنا۔">Sudden Facial Weakness — understanding recovery and rehabilitation options.</p>
+                    </a>
+
+                    <a href="stroke.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-heart-pulse"></i></div>
+                        <h3 data-en="Stroke" data-ur="فالج">Stroke</h3>
+                        <p data-en="Cerebrovascular Accident — early rehab, movement recovery, and daily function." data-ur="دماغی خون کی روانی میں خرابی — ابتدائی بحالی اور روزمرہ زندگی۔">Cerebrovascular Accident — early rehab, movement recovery, and daily function.</p>
+                    </a>
+
+                    <a href="parkin.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-hand-holding-medical"></i></div>
+                        <h3 data-en="Parkinson's Disease" data-ur="پارکنسن کی بیماری">Parkinson's Disease</h3>
+                        <p data-en="When Movement Becomes Difficult — balance, gait, and quality of life strategies." data-ur="جب حرکت مشکل ہو جائے — توازن، چال اور معیار زندگی۔">When Movement Becomes Difficult — balance, gait, and quality of life strategies.</p>
+                    </a>
+
+                    <a href="multiple.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3 data-en="Multiple Sclerosis (MS)" data-ur="ملٹیپل اسکلیروسس">Multiple Sclerosis (MS)</h3>
+                        <p data-en="When the Nervous System Is Under Attack — fatigue, mobility, and management." data-ur="جب اعصابی نظام پر حملہ ہو — تھکن، نقل و حرکت اور انتظام۔">When the Nervous System Is Under Attack — fatigue, mobility, and management.</p>
+                    </a>
+
+                </div>
+
+                <!-- RHEUMATOLOGY CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-joint"></i data-en="Rheumatology" data-ur="جوڑوں کی بیماریاں"> Rheumatology</h3>
+                <div class="conditions-grid">
+
+                    <a href="rheumatology_conditions.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-hand-fist"></i></div>
+                        <h3 data-en="Rheumatoid Arthritis" data-ur="ریمیٹائڈ آرتھرائٹس">Rheumatoid Arthritis</h3>
+                        <p data-en="When the Immune System Affects the Joints — joint protection and guided rehab." data-ur="جب مدافعتی نظام جوڑوں کو متاثر کرے — جوڑوں کی حفاظت اور بحالی۔">When the Immune System Affects the Joints — joint protection and guided rehab.</p>
+                    </a>
+
+                    <a href="gout.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-droplet"></i></div>
+                        <h3 data-en="Gout" data-ur="گاؤٹ">Gout</h3>
+                        <p data-en="Sudden Joint Pain Due to Uric Acid Crystals — flare management and recovery." data-ur="یورک ایسڈ کی وجہ سے اچانک جوڑوں کا درد — حملے کا انتظام اور بحالی۔">Sudden Joint Pain Due to Uric Acid Crystals — flare management and recovery.</p>
+                    </a>
+
+                    <a href="ankl.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-arrows-up-down"></i></div>
+                        <h3 data-en="Ankylosing Spondylitis" data-ur="اینکائیلوزنگ اسپونڈیلائٹس">Ankylosing Spondylitis</h3>
+                        <p data-en="When Inflammation Affects the Spine Over Time — mobility, posture, and exercise." data-ur="جب ریڑھ کی ہڈی میں سوزش ہو — حرکت، پوسچر اور ورزش۔">When Inflammation Affects the Spine Over Time — mobility, posture, and exercise.</p>
+                    </a>
+
+                </div>
+
+                <!-- VASCULAR CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-heart-circle-plus"></i data-en="Vascular" data-ur="رگوں کی بیماریاں"> Vascular</h3>
+                <div class="conditions-grid">
+
+                    <a href="vascular_conditions.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-wave-square"></i></div>
+                        <h3 data-en="Varicose Veins" data-ur="وریکوس وینز">Varicose Veins</h3>
+                        <p data-en="When Leg Veins Become Enlarged — circulation, calf strengthening, and care." data-ur="جب ٹانگوں کی رگیں پھیل جائیں — خون کی روانی اور پنڈلی کی مضبوطی۔">When Leg Veins Become Enlarged — circulation, calf strengthening, and care.</p>
+                    </a>
+
+                </div>
+
+                <!-- OTHER CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-notes-medical"></i data-en="Other Conditions" data-ur="دیگر مسائل"> Other Conditions</h3>
+                <div class="conditions-grid">
+
+                    <a href="migrane.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-head-side-virus"></i></div>
+                        <h3 data-en="Migraine" data-ur="مائیگرین">Migraine</h3>
+                        <p data-en="More Than Just a Headache — triggers, physio role, and management strategies." data-ur="صرف سر درد سے بڑھ کر — محرکات، فزیوتھراپی کا کردار اور انتظام۔">More Than Just a Headache — triggers, physio role, and management strategies.</p>
+                    </a>
+
+                    <a href="other_conditions.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-person-rays"></i></div>
+                        <h3 data-en="Fibromyalgia" data-ur="فبرومائالجیا">Fibromyalgia</h3>
+                        <p data-en="When Pain Is Widespread and Persistent — central sensitization and graded activity." data-ur="جب درد پورے جسم میں ہو — مرکزی حساسیت اور بتدریج سرگرمی۔">When Pain Is Widespread and Persistent — central sensitization and graded activity.</p>
+                    </a>
+
+                </div>
+
+                <!-- PAEDIATRIC CONDITIONS -->
+                <h3 class="category-label"><i class="fas fa-child"></i data-en="Paediatric" data-ur="بچوں کے مسائل"> Paediatric</h3>
+                <div class="conditions-grid">
+
+                    <a href="paediatric_conditions.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-shoe-prints"></i></div>
+                        <h3 data-en="Flat Feet in Children" data-ur="بچوں میں چپٹے پاؤں">Flat Feet in Children</h3>
+                        <p data-en="When a Child's Arch Does Not Develop — assessment, guidance, and when to act." data-ur="جب بچے کا قوس نہ بنے — معائنہ، رہنمائی اور کب کارروائی کریں۔">When a Child's Arch Does Not Develop — assessment, guidance, and when to act.</p>
+                    </a>
+
+                    <a href="toe.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-child-reaching"></i></div>
+                        <h3 data-en="Toe Walking in Children" data-ur="بچوں میں انگلیوں پر چلنا">Toe Walking in Children</h3>
+                        <p data-en="When a Child Walks on Tiptoes — causes, assessment, and rehabilitation." data-ur="جب بچہ پنجوں پر چلے — وجوہات، معائنہ اور بحالی۔">When a Child Walks on Tiptoes — causes, assessment, and rehabilitation.</p>
+                    </a>
+
+                    <a href="tor.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-rotate"></i></div>
+                        <h3 data-en="Torticollis (Wry Neck)" data-ur="گردن کا ایک طرف جھکنا">Torticollis (Wry Neck)</h3>
+                        <p data-en="When the Neck Tilts to One Side — early intervention and stretching strategies." data-ur="جب گردن ایک طرف جھک جائے — ابتدائی مداخلت اور اسٹریچنگ۔">When the Neck Tilts to One Side — early intervention and stretching strategies.</p>
+                    </a>
+
+                    <a href="palsy.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-baby"></i></div>
+                        <h3 data-en="Cerebral Palsy" data-ur="دماغی فالج">Cerebral Palsy</h3>
+                        <p data-en="When Movement and Posture Are Affected from Birth — functional rehab goals." data-ur="جب پیدائش سے حرکت اور پوسچر متاثر ہو — بحالی کے مقاصد۔">When Movement and Posture Are Affected from Birth — functional rehab goals.</p>
+                    </a>
+
+                    <a href="delayed.html" class="condition-card">
+                        <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3 data-en="Delayed Milestones" data-ur="بچے کی نشوونما میں تاخیر">Delayed Milestones</h3>
+                        <p data-en="When a Child's Development Is Slower Than Expected — early support and guidance." data-ur="جب بچے کی نشوونما سست ہو — ابتدائی مدد اور رہنمائی۔">When a Child's Development Is Slower Than Expected — early support and guidance.</p>
+                    </a>
+
+                </div>
+
+                <p class="conditions-note">
+                    ⚠️ This content is for educational purposes only and does not replace professional medical advice. Always consult a qualified healthcare provider for diagnosis and treatment.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ============================================
+             CONDITION DETAIL MODAL (Hidden by Default)
+             ============================================ -->
+        <div id="conditionModal" class="modal condition-modal">
+            <div class="modal-content large">
+                <button class="close-btn" onclick="closeConditionModal()">&times;</button>
+                <div id="conditionContent"></div>
+            </div>
+        </div>
+
+        <!-- ============================================
+             HOW IT WORKS SECTION
+             ============================================ -->
+        <section class="how-it-works">
+            <div class="container">
+
+                <h2 data-en="How Relieve helps you" data-ur="Relieve کیسے مدد کرتا ہے؟">
+                    How Relieve helps you
+                </h2>
+
+                <div class="steps-grid">
+
+                    <!-- Step 1 -->
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h3 data-en="Understand the cause" data-ur="مسئلہ سمجھیں">
+                            Understand the cause
+                        </h3>
+                        <p data-en="Learn the common reasons behind pain and what actually matters clinically."
+                            data-ur="درد کی عام وجوہات اور اصل وجہ کے فرق کو سمجھیں۔">
+                            Learn the common reasons behind pain and what actually matters clinically.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h3 data-en="Know what is serious" data-ur="خطرناک علامات پہچانیں">
+                            Know what is serious
+                        </h3>
+                        <p data-en="Identify red flags and decide when you should seek medical care urgently."
+                            data-ur="کب فوراً ڈاکٹر کو دکھانا ضروری ہے۔">
+                            Identify red flags and decide when you should seek medical care urgently.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h3 data-en="Choose safe next steps" data-ur="محفوظ اگلا قدم">
+                            Choose safe next steps
+                        </h3>
+                        <p data-en="Get guidance on activity modification, load management, and physiotherapy assessment approach."
+                            data-ur="Activity modification اور physiotherapy assessment کی سمجھ۔">
+                            Get guidance on activity modification, load management, and physiotherapy assessment
+                            approach.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             ABOUT FOUNDER SECTION
+             ============================================ -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+
+                    <!-- Image/Avatar -->
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <img src="images/doctor.jpg" alt="Dr Ahmed Raza">
+                        </div>
+                    </div>
+
+                    <!-- Text Content -->
+                    <div class="about-text">
+                        <h2 data-en="Meet Dr. Ahmad Raza (DPT)" data-ur="ڈاکٹر احمد رضا (DPT) سے ملیں">
+                            Meet Dr. Ahmad Raza
+                        </h2>
+                        <p data-en="Physiotherapist working in hospital settings, focused on evidence-based rehabilitation, musculoskeletal and neurological physiotherapy, and patient education."
+                            data-ur="Hospital-based physiotherapist — evidence-based rehabilitation اور patient education پر فوکس۔">
+                            Physiotherapist working in hospital settings, focused on evidence-based rehabilitation,
+                            musculoskeletal and neurological physiotherapy, and patient education.
+                        </p>
+                        <a href="https://wa.me/923222838214" class="btn-primary" target="_blank"
+                            data-en="About Dr. Ahmad Raza" data-ur="مزید جانیں">
+                            About Dr. Ahmad Raza
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             TESTIMONIALS SECTION
+             ============================================ -->
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+
+                <h2 data-en="Patient Testimonials" data-ur="مریضوں کے تاثرات">
+                    Patient Testimonials
+                </h2>
+
+                <div class="testimonials-grid">
+
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p data-en="My knee pain reduced significantly and now stairs are manageable. Very professional and guided exercises."
+                            data-ur="میرے گھٹنے کا درد بہت کم ہوگیا اور اب سیڑھیاں آسان ہیں۔ بہت پیشہ ورانہ رہنمائی۔">
+                            My knee pain reduced significantly and now stairs are manageable. Very professional and
+                            guided exercises.
+                        </p>
+                        <span class="patient-name" data-en="— Sana A., Karachi" data-ur="— ثناء، کراچی">
+                            — Zain A., Karachi
+                        </span>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p data-en="Back pain improved within weeks. Exercises were easy and effective. Dr. Ahmad explained everything clearly."
+                            data-ur="کمر کا درد ہفتوں میں بہتر ہوگیا۔ ورزشیں آسان اور مؤثر تھیں۔ ڈاکٹر احمد نے سب کچھ واضح کیا۔">
+                            Back pain improved within weeks. Exercises were easy and effective. Dr. Ahmad explained
+                            everything clearly.
+                        </p>
+                        <span class="patient-name" data-en="— Patient, Lahore" data-ur="— مریض، لاہور">
+                            — Patient, Lahore
+                        </span>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p data-en="I had severe heel pain in mornings. After rehab plan, pain reduced and walking improved. Highly recommended!"
+                            data-ur="صبح ایڑی میں شدید درد تھا۔ ریہب پلان کے بعد درد کم اور چلنا بہتر ہوگیا۔ بہت تجویز کردہ!">
+                            I had severe heel pain in mornings. After rehab plan, pain reduced and walking improved.
+                            Highly recommended!
+                        </p>
+                        <span class="patient-name" data-en="— Anonymous" data-ur="— گمنام">
+                            — Anonymous
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             NEWSLETTER SECTION
+             ============================================ -->
+        <section class="newsletter">
+            <div class="container">
+
+                <h2 data-en="Stay updated" data-ur="اپڈیٹس حاصل کریں">
+                    Stay updated
+                </h2>
+                <p data-en="Get weekly physiotherapy education, pain science, and recovery guidance."
+                    data-ur="ہر ہفتے physiotherapy education اور recovery guidance۔">
+                    Get weekly physiotherapy education, pain science, and recovery guidance.
+                </p>
+
+                <!-- Subscription Form -->
+                <form class="newsletter-form" onsubmit="handleSubscribe(event)">
+                    <input type="email" placeholder="Enter your email" required>
+                    <input type="tel" placeholder="WhatsApp (optional)">
+                    <button type="submit" class="btn-primary" data-en="Subscribe" data-ur="سبسکرائب کریں">
+                        Subscribe
+                    </button>
+                </form>
+
+                <p class="privacy-note" data-en="No spam. You can unsubscribe anytime."
+                    data-ur="No spam. You can unsubscribe anytime.">
+                    No spam. You can unsubscribe anytime.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ============================================
+             FOOTER CTA SECTION
+             ============================================ -->
+        <section id="contact" class="footer-cta">
+            <div class="container">
+
+                <h2 data-en="Need help deciding what to do next?" data-ur="اگلا قدم فیصلہ کرنے میں مدد چاہیے؟">
+                    Need help deciding what to do next?
+                </h2>
+                <p data-en="Message Relieve on WhatsApp for guidance on the next step."
+                    data-ur="Relieve پر WhatsApp کریں اگلے قدم کی رہنمائی کے لیے۔">
+                    Message Relieve on WhatsApp for guidance on the next step.
+                </p>
+
+                <!-- WhatsApp CTA Button -->
+                <a href="https://wa.me/923222838214" class="btn-whatsapp-large" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span data-en="WhatsApp Now" data-ur="ابھی WhatsApp کریں">
+                        WhatsApp Now
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- ============================================
+             FOOTER
+             ============================================ -->
+        <footer class="footer">
+            <div class="container">
+
+                <div class="footer-content">
+
+                    <!-- Brand Info -->
+                    <div class="footer-brand">
+                        <h3><u>Relieve</u></h3>
+                        <p data-en="Evidence-based Physiotherapy Education"
+                            data-ur="Evidence-based Physiotherapy Education">
+                            <u> Physiotherapy Education </u>
+                        </p>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="footer-contact">
+                        <p>
+                            <i class="fas fa-envelope"></i>
+                            <u> ahmedrazaramzan@outlook.com </u>
+                        </p>
+                        <p>
+                            <i class="fas fa-phone"></i>
+                            <u> 0322-2838214 </u>
+                        </p>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/share/1CSMPTyWQ9/" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/drahmedphysiotherapist?igsh=enQ5anB5ODBxMmRv"
+                            target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/ahmed-raza-95a808220/" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+
+                        <a href="https://www.tiktok.com/@drahmed_physiotherapist?_r=1&_t=ZS-94Ku8xke0me"
+                            target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                    <!-- Footer Bottom -->
+                    <div class="footer-bottom">
+                        <p data-en="Disclaimer: Relieve provides educational content and does not replace medical diagnosis or emergency care."
+                            data-ur="ڈس کلیمر: Relieve صرف تعلیمی مواد فراہم کرتا ہے اور طبی تشخیص یا ہنگامی دیکھ بھال کا متبادل نہیں ہے۔">
+                            Disclaimer: Relieve provides educational content and does not replace medical diagnosis or
+                            emergency care.
+                        </p>
+                        <p>&copy; 2024 Relieve. All rights reserved.</p>
+                    </div>
+
+                </div>
+        </footer>
+
+    </div><!-- End Main Website -->
+
+    <!-- ============================================
+         JAVASCRIPT FILE LINK
+         ============================================ -->
+    <script src="app.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
